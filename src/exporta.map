@@ -1,0 +1,5 @@
+/* The only thing the host sees of the library. */
+{
+    global: VSTPluginMain;
+    local: *;
+};
